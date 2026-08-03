@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "label-to-lab: a pre-registered test of whether ingredient labels predict measured acrylamide"
+message: "If you use this repository or its findings, please cite it as below."
+type: software
+authors:
+  - given-names: Gautam
+    family-names: Khosla
+    alias: GautamTalksDev
+repository-code: "https://github.com/GautamTalksDev/label-to-lab"
+abstract: >-
+  A pre-registered study testing whether a packaged food's declared ingredient
+  list predicts its laboratory-measured acrylamide concentration, using FDA
+  individual-product survey data (2011 and 2015 waves) joined to Open Food Facts
+  ingredient lists. The primary hypothesis failed its pre-registered threshold:
+  a censored regression achieved a 9.8% RMSE reduction against a category-median
+  baseline (95% CI 5.1-13.9%) where 20% was required. Secondary findings quantify
+  a lot-to-lot noise floor of 0.223 log10 units, demonstrate that food category
+  labels do not denote stable food populations across independent sampling waves,
+  and measure a ~40% record-linkage rate between the two largest public datasets
+  in this domain.
+keywords:
+  - acrylamide
+  - process contaminants
+  - pre-registration
+  - negative results
+  - censored regression
+  - record linkage
+  - open food facts
+  - reproducible research
+license: MIT
+version: 1.0.0
+date-released: "2026-08-02"
