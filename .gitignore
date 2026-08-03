@@ -6,3 +6,13 @@ data/interim/
 data/raw/*.parquet
 *.parquet
 .DS_Store
+*:Zone.Identifier
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+*.log
+.cursor/
