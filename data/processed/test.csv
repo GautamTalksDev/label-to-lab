@@ -1,0 +1,1042 @@
+category_raw,product_name_raw,ppb_raw,survey_wave,is_censored,censoring_direction,acrylamide_ppb_numeric,loq_ppb,source
+Beans,Bush's Best Dark Red Kidney Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Bush's Best Dark Red Kidney Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Bush's Best Original Baked Beans,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Beans,Bush's Best Original Baked Beans ,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Beans,Bush's Best Pinto Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Bush's Best Pinto Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Bush's Best Seasoned Recipe Black Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Bush's Best Seasoned Recipe Black Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Great Value Baked Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Great Value Baked Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Great Value Dark Red Kidney Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Great Value Dark Red Kidney Beans,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Beans,Great Value Pinto Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Great Value Pinto Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Great Value Seasoned Black Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Great Value Seasoned Black Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,KC Masterpiece Baked Beans Hickory Brown Sugar,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+Beans,KC Masterpiece Baked Beans Hickory Brown Sugar,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Beans,Luck's Black Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Luck's Black Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Van Camp's Baked Beans Original,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Beans,Van Camp's Baked Beans Original,27,2015,False,,27,10.0,FDA_individual_products_xlsx
+Beans,Walnut Acres Organic Baked Beans Vegetarian,160,2015,False,,160,10.0,FDA_individual_products_xlsx
+Beans,Walnut Acres Organic Baked Beans Vegetarian,160,2015,False,,160,10.0,FDA_individual_products_xlsx
+Beans,Wild Oats Marketplace Organic Dark Red Kidney Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Wild Oats Marketplace Organic Dark Red Kidney Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Wild Oats Marketplace Organic Pinto Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beans,Wild Oats Marketplace Organic Pinto Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Clover Valley 100% Prune Juice,160,2015,False,,160,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Clover Valley 100% Prune Juice,170,2015,False,,170,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Great Value 100% Prune Juice,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Land O Lakes Cocoa Classics Chocolate Supreme  Hot Cocoa Mix,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Land O Lakes Cocoa Classics Chocolate Supreme  Hot Cocoa Mix,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Nestle Abuelita Authentic Mexican Chocolate Mix,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Nestle Abuelita Authentic Mexican Chocolate Mix,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Shur Fine Rich Cocoa Hot Cocoa Mix,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Shur Fine Rich Cocoa Hot Cocoa Mix,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Starbucks Hot Cocoa Mix Double Chocolate,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Starbucks Hot Cocoa Mix Double Chocolate,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Sunsweet Prune Juice,200,2015,False,,200,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Swiss Miss Rich Chocolate Hot Cocoa Mix,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Beverage (Other Than Coffee),Swiss Miss Rich Chocolate Hot Cocoa Mix,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Aunt Jemima Homestyle Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Aunt Jemima Homestyle Pancakes,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Aunt Jemima Lil' Griddles Mini Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Aunt Jemima Lil' Griddles Mini Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),"Bob Evans Breakfast Bakes Sausage, Egg, Cheese, & Hash Browns",30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),"Bob Evans Breakfast Bakes Sausage, Egg, Cheese, & Hash Browns",30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Cracker Barrel Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Cracker Barrel Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),De Wafelbakkers Buttermilk Pancakes,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),De Wafelbakkers Buttermilk Pancakes,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Giant Brand Buttermilk Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Giant Brand Buttermilk Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Giant Brand Extra Fluffy Waffles Belgian Style,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Giant Brand Extra Fluffy Waffles Belgian Style,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Giant Brand Pancakes Original,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Giant Brand Pancakes Original,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),IHOP Buttermilk Pancakes,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),IHOP Buttermilk Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Kellogg's Eggo French Toaster Sticks Original,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Kellogg's Eggo French Toaster Sticks Original,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Lucy's Diner Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Lucy's Diner Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Village Inn Multigrain Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Village Inn Multigrain Pancakes,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Woody's Grille Buttermilk Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Breakfast Foods (Other Than Cereal),Woody's Grille Buttermilk Pancakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Brer Rabbit Unsulphured Blackstrap Molasses,450,2015,False,,450,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Brer Rabbit Unsulphured Blackstrap Molasses,970,2015,False,,970,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Cadbury Dairy Milk Chocolate,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Cadbury Dairy Milk Chocolate,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Dove Milk Chocolate,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Dove Milk Chocolate,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Ghirardelli Gourmet Milk Chocolate,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Ghirardelli Gourmet Milk Chocolate,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Gimbal's Gourmet Jelly Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Gimbal's Gourmet Jelly Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Good & Delish Aussie Style Licorice Classic Black Flavor,160,2015,False,,160,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Good & Delish Aussie Style Licorice Classic Black Flavor,160,2015,False,,160,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Good & Plenty Licorice Candy,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Good & Plenty Licorice Candy,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Grandma's Molasses Unsulphured Original,290,2015,False,,290,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Grandma's Molasses Unsulphured Original,370,2015,False,,370,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Great Value Liquid No Calorie Stevia ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Great Value Liquid No Calorie Stevia ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Hershey's Symphony Creamy Milk Chocolate,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Hershey's Symphony Creamy Milk Chocolate,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,House of Herbs Blackstrap Molasses,2160,2015,False,,2160,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,House of Herbs Blackstrap Molasses,2110,2015,False,,2110,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,HyVee Candy Corn,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,HyVee Candy Corn,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Karo Light Corn Syrup ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Karo Light Corn Syrup ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Kelly's Delight Pure Cane Liquid Sugar,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Kelly's Delight Pure Cane Liquid Sugar,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Milky Way Bar,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Milky Way Bar,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Necco Mary Jane ,150,2015,False,,150,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Necco Mary Jane ,210,2015,False,,210,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Nestle Baby Ruth Bar,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Nestle Baby Ruth Bar,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Nice! Bit-O-Honey,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Nice! Bit-O-Honey,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Nice! Candy Corn,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Nice! Candy Corn,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Nice! Mary Jane,320,2015,False,,320,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Nice! Mary Jane,280,2015,False,,280,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Nice! Milk Chocolate Coins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Nice! Milk Chocolate Coins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Panda All Natural Soft Licorice,250,2015,False,,250,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Panda All Natural Soft Licorice,200,2015,False,,200,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Pearson's Bit-O-Honey,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Pearson's Bit-O-Honey,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Peter Paul Almond Joy Milk Chocolate Coconut & Almonds,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Peter Paul Almond Joy Milk Chocolate Coconut & Almonds,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Skinnygirl Liquid Sweetener Stevia Extract,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Skinnygirl Liquid Sweetener Stevia Extract,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Slow As Molasses Unsulphured Pure Blackstrap,380,2015,False,,380,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Slow As Molasses Unsulphured Pure Blackstrap,290,2015,False,,290,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Snickers Unwrapped Bites,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Snickers Unwrapped Bites,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Tate + Lyle Pure Cane Syrup Hazelnut,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Tate + Lyle Pure Cane Syrup Hazelnut,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Turtles Brand Caramel Nut Clusters Original Pecan Chocolate Caramel ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Turtles Brand Caramel Nut Clusters Original Pecan Chocolate Caramel ,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Wholesome Organic Molasses Unsulphured,870,2015,False,,870,10.0,FDA_individual_products_xlsx
+Candy and Sweeteners,Wholesome Organic Molasses Unsulphured,580,2015,False,,580,10.0,FDA_individual_products_xlsx
+Cereals,365 Everyday Value Little Cubbies ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,365 Everyday Value Little Cubbies ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,Best Choice Corn Flakes Cereal,380,2015,False,,380,10.0,FDA_individual_products_xlsx
+Cereals,Best Choice Corn Flakes Cereal,370,2015,False,,370,10.0,FDA_individual_products_xlsx
+Cereals,Clover Valley Corn Flakes,360,2015,False,,360,10.0,FDA_individual_products_xlsx
+Cereals,Clover Valley Corn Flakes,330,2015,False,,330,10.0,FDA_individual_products_xlsx
+Cereals,"Essential Everyday Muesli with Raisins, Dates & Almonds",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,"Essential Everyday Muesli with Raisins, Dates & Almonds",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,Full Circle Organic Toasted Oats,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,Full Circle Organic Toasted Oats,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,General Mills Corn Chex ,1210,2015,False,,1210,10.0,FDA_individual_products_xlsx
+Cereals,General Mills Corn Chex ,1200,2015,False,,1200,10.0,FDA_individual_products_xlsx
+Cereals,Great Value Corn Flakes,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+Cereals,Great Value Corn Flakes,110,2015,False,,110,10.0,FDA_individual_products_xlsx
+Cereals,Kashi Organic Promise Cinnamon Harvest,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,Kashi Organic Promise Cinnamon Harvest,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,Kellogg's Corn Flakes,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Cereals,Kellogg's Corn Flakes,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Cereals,Kroger Frosted Toasted Oats with Marshmallows,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Cereals,Kroger Frosted Toasted Oats with Marshmallows,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,Laura Lynn Shredded Wheat Bite Size,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Cereals,Laura Lynn Shredded Wheat Bite Size,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,Malt O Meal Raisin Bran,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Cereals,Malt O Meal Raisin Bran,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Cereals,Mom's Best Cereals Toasted Wheat-Fuls,150,2015,False,,150,10.0,FDA_individual_products_xlsx
+Cereals,Mom's Best Cereals Toasted Wheat-Fuls,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+Cereals,Nature's Path Organic Whole O's,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,Nature's Path Organic Whole O's,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Cereals,One Degree Veganic Sprouted Ancient Grain O's,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Cereals,One Degree Veganic Sprouted Ancient Grain O's,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+Cereals,Post Honey Bunches of Oats Crunchy Honey Roasted,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,Post Honey Bunches of Oats Crunchy Honey Roasted,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,"Quaker Simply Granola Oats, Honey, Raisins & Almonds",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,"Quaker Simply Granola Oats, Honey, Raisins & Almonds",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,The Silver Palate Grain Berry Bran Flakes,70,2015,False,,70,10.0,FDA_individual_products_xlsx
+Cereals,The Silver Palate Grain Berry Bran Flakes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,Trader Joe's Maple Pecan Clusters,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,Trader Joe's Maple Pecan Clusters,130,2015,False,,130,10.0,FDA_individual_products_xlsx
+Cereals,Weightwatchers Oat Clusters with Almonds,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cereals,Weightwatchers Oat Clusters with Almonds,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Annie's Organic PB&J Chewy Granola Bars,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Annie's Organic PB&J Chewy Granola Bars,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Archway Homestyle Classics Crispy Gingersnap Cookies,220,2015,False,,220,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Archway Homestyle Classics Crispy Gingersnap Cookies,200,2015,False,,200,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Bill Rhodes Bakery Gingerbread Cookie,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Caribou Coffee Classic Milk Chocolate Chunk Cookies,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Caribou Coffee Classic Milk Chocolate Chunk Cookies,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Cascadian Farm Chewy Chocolate Chip Granola Bars,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Cascadian Farm Chewy Chocolate Chip Granola Bars,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Clif Energy Bar Chocolate Chip,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Clif Energy Bar Chocolate Chip,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Cub Fresh Ginger Cookies,70,2015,False,,70,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Cub Fresh Ginger Cookies,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Essential Everyday Chewy Chocolate Chip Granola Bars,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Essential Everyday Chewy Chocolate Chip Granola Bars,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Essential Everyday Fudge Wafer Cookies,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Essential Everyday Fudge Wafer Cookies,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Essential Everyday Ginger Snaps,377,2015,False,,377,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Giant Brand Crunchy Peanut Butter Granola Bar,740,2015,False,,740,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Giant Brand Crunchy Peanut Butter Granola Bar,960,2015,False,,960,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Giant Performance Bar Peanut Butter Chocolate Chip ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Giant Performance Bar Peanut Butter Chocolate Chip ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Great Value Chewy Protein Bars Peanut Butter & Dark Chocolate,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Great Value Chewy Protein Bars Peanut Butter & Dark Chocolate,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Great Value Classic Chocolate Chip Cookies,300,2015,False,,300,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Great Value Classic Chocolate Chip Cookies,470,2015,False,,470,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Great Value Ginger Snaps ,650,2015,False,,650,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Great Value Ginger Snaps ,720,2015,False,,720,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Homekist Cookies Chocolate Chip,70,2015,False,,70,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Homekist Cookies Chocolate Chip,163,2015,False,,163,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Kashi Honey Almond Flax Chewy Granola Bars,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Kashi Honey Almond Flax Chewy Granola Bars,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Keebler Chips Deluxe Cookies Original,250,2015,False,,250,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Keebler Chips Deluxe Cookies Original,150,2015,False,,150,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Kind Almond and Apricot Bars,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Kind Almond and Apricot Bars,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Larabar Fruit & Nut Food Bar Cherry Pie,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Larabar Fruit & Nut Food Bar Cherry Pie,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Luna LemonZest Nutrition Bar,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Luna LemonZest Nutrition Bar,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Lunds & Byerlys Our Bakery Iced Ginger Cookies,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Lunds & Byerlys Our Bakery Iced Ginger Cookies,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Lunds & Byerlys Our Bakery Sugar Cookies,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Lunds & Byerlys Our Bakery Sugar Cookies,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and granola bars,Martha Harp's Gold Chocolate Chunk Cookies,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Cookies and granola bars,Martha Harp's Gold Chocolate Chunk Cookies,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Meijer Ginger Snaps,190,2015,False,,190,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Meijer Ginger Snaps,260,2015,False,,260,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Nabisco Chips Ahoy! Chocolate Chip Cookies Original,250,2015,False,,250,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Nabisco Chips Ahoy! Chocolate Chip Cookies Original,133,2015,False,,133,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Nabisco Ginger Snaps ,680,2015,False,,680,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Nabisco Ginger Snaps ,1060,2015,False,,1060,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Nabisco Ginger Snaps ,740,2015,False,,740,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Nabisco Ginger Snaps ,1450,2015,False,,1450,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Nature Valley Oats n' Honey Crunchy Granola Bars,440,2015,False,,440,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Nature Valley Oats n' Honey Crunchy Granola Bars,370,2015,False,,370,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Newman's Own Ginger O's ,290,2015,False,,290,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Newman's Own Ginger O's ,300,2015,False,,300,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Panera Bread Toffee Nut Cookie,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Panera Bread Toffee Nut Cookie,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Pepperidge Farm Milano Dark Chocolate Cookies,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Pepperidge Farm Milano Dark Chocolate Cookies,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Perkins Restaurant & Bakery Sugar Cookie,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Perkins Restaurant & Bakery Sugar Cookie,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Power Bar Performance Energy Bar Chocolate,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Power Bar Performance Energy Bar Chocolate,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Power Crunch Protein Energy Bar Original,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Power Crunch Protein Energy Bar Original,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Publix Bakery Cookies San Francisco Cookies,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Publix Bakery Cookies San Francisco Cookies,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Pure Organic Wild Blueberry Bar,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Pure Organic Wild Blueberry Bar,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Quaker Chewy S'mores Granola Bars,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Quaker Chewy S'mores Granola Bars,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,QuestBar Protein Bar Double Chocolate Chunk,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,QuestBar Protein Bar Double Chocolate Chunk,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Safeway Kitchens Treasure Chips Original Cookies ,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Safeway Kitchens Treasure Chips Original Cookies ,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Safeway Signature Kitchens Chocolate Chip Chewy Granola Bars,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Safeway Signature Kitchens Chocolate Chip Chewy Granola Bars,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,ShaSha Co. Ginger Snaps Spelt,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,ShaSha Co. Ginger Snaps Spelt,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Springfield Chocolate Chip Cookies,220,2015,False,,220,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Springfield Chocolate Chip Cookies,480,2015,False,,480,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Stauffer's Ginger Snaps,900,2015,False,,900,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Stauffer's Ginger Snaps,997,2015,False,,997,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,The Fresh Market Fresh Bakery Salted Caramel Cookie,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,ThinkThin Protein Nut Bar Chocolate Coconut Almond,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,ThinkThin Protein Nut Bar Chocolate Coconut Almond,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Trader Joe's Chocolate Chip Cookie Dunkers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Trader Joe's Chocolate Chip Cookie Dunkers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Trader Joe's Gluten Free Ginger Snaps,150,2015,False,,150,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Trader Joe's Gluten Free Ginger Snaps,340,2015,False,,340,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Trader Joe's Triple Ginger Snaps,160,2015,False,,160,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Trader Joe's Triple Ginger Snaps,110,2015,False,,110,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Voortman Oatmeal Raisin Cookies,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Voortman Oatmeal Raisin Cookies,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Wal-Mart The Bakery Signature Chocolate Chunk Cookies,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Wal-Mart The Bakery Sugar Free Chocolate Chunk Cookies,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Wild Oats Marketplace Organic Crunchy Peanut Butter Granola Bars,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+Cookies and Granola Bars,Wild Oats Marketplace Organic Crunchy Peanut Butter Granola Bars,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Crackers,Anjou Bakery Provisions Company Crostini Fruit & Nut,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Crackers,Anjou Bakery Provisions Company Crostini Fruit & Nut,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Crackers,Back to Nature Multigrain Flax Seeded Flatbread Crackers,400,2015,False,,400,10.0,FDA_individual_products_xlsx
+Crackers,Back to Nature Multigrain Flax Seeded Flatbread Crackers,410,2015,False,,410,10.0,FDA_individual_products_xlsx
+Crackers,Cheez It Baked White Cheddar Snack Crackers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Crackers,Cheez It Baked White Cheddar Snack Crackers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Crackers,Essential Everyday Thin Wheat Crackers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Crackers,Essential Everyday Thin Wheat Crackers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Crackers,Giant Food Baked Wheat Snack Crackers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Crackers,Giant Food Baked Wheat Snack Crackers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Crackers,Great Value Saltine Crackers,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+Crackers,Great Value Saltine Crackers,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Crackers,Haggen Saltine Crackers Unsalted Tops,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Crackers,Haggen Saltine Crackers Unsalted Tops,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Crackers,Haggen Wheat Wafers Made From Whole Grain,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Crackers,Haggen Wheat Wafers Made From Whole Grain,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Crackers,Homekist Saltines,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Crackers,Homekist Saltines,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Crackers,Mary's Gone Crackers Herb Crackers,200,2015,False,,200,10.0,FDA_individual_products_xlsx
+Crackers,Mary's Gone Crackers Herb Crackers,310,2015,False,,310,10.0,FDA_individual_products_xlsx
+Crackers,Meijer Apricot & Raisin Cracker Crisps,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Crackers,Meijer Apricot & Raisin Cracker Crisps,47,2015,False,,47,10.0,FDA_individual_products_xlsx
+Crackers,Meijer Reduced Fat Baked Wheat Crackers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Crackers,Meijer Reduced Fat Baked Wheat Crackers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Crackers,Nabisco Ritz Crackers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Crackers,Nabisco Ritz Crackers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Crackers,Nabisco Whole Grain Original Wheat Thins,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Crackers,Nabisco Whole Grain Original Wheat Thins,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Crackers,Red Oval Farms Stoned Wheat Thins Wheat Crackers,270,2015,False,,270,10.0,FDA_individual_products_xlsx
+Crackers,Red Oval Farms Stoned Wheat Thins Wheat Crackers,330,2015,False,,330,10.0,FDA_individual_products_xlsx
+Crackers,Safeway Kitchens Original Thin Wheat Baked Snack Crackers,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+Crackers,Safeway Kitchens Original Thin Wheat Baked Snack Crackers,110,2015,False,,110,10.0,FDA_individual_products_xlsx
+Crackers,Safeway Kitchens Saltine Crackers,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Crackers,Safeway Kitchens Saltine Crackers,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Crackers,Special Value Saltines,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Crackers,Special Value Saltines,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Crackers,Streit's Matzos Lightly Salted,800,2015,False,,800,10.0,FDA_individual_products_xlsx
+Crackers,Streit's Matzos Lightly Salted,220,2015,False,,220,10.0,FDA_individual_products_xlsx
+Crackers,Sunshine Krispy Saltine Crackers,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Crackers,Sunshine Krispy Saltine Crackers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Crackers,Town House Flatbread  Sea Salt & Olive Oil ,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Crackers,Town House Flatbread  Sea Salt & Olive Oil ,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Crackers,Trader Joe's Reduced Guilt Wheat Crisps,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Crackers,Trader Joe's Reduced Guilt Wheat Crisps,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Crackers,Traders Joe's Fig & Olive Crisps,350,2015,False,,350,10.0,FDA_individual_products_xlsx
+Crackers,Traders Joe's Fig & Olive Crisps,160,2015,False,,160,10.0,FDA_individual_products_xlsx
+Crackers,Wasa Hearty Whole Grain Crispbread,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Crackers,Wasa Hearty Whole Grain Crispbread,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Crackers,Weis Original Saltines,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Crackers,Weis Original Saltines,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Burger King Fried Fish,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Burger King Fried Fish,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Colton's Steak House Fried Catfish,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Colton's Steak House Fried Catfish,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Dixie Cafe Fried Catfish Fillet,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Dixie Cafe Fried Catfish Fillet,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Dominos Cheese Pizza,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Dominos Cheese Pizza,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),KFC Fried Chicken,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),KFC Fried Chicken,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Maria's Mexican Restaurant Taco (Crunchy),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Maria's Mexican Restaurant Taco (Crunchy),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Papa John's Cheese Pizza,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Papa John's Cheese Pizza,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Pizza Hut Cheese Pizza ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Pizza Hut Cheese Pizza ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Red Onion Café Coconut Fried Chicken ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Red Onion Café Coconut Fried Chicken ,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Sonic Burrito,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Sonic Burrito,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Sonic Fried Chicken Tenders,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Sonic Fried Chicken Tenders,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Stone Mountain Pizza Cafe Cheese Pizza ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Stone Mountain Pizza Cafe Cheese Pizza ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Taco Bell Burrito Supreme Beef,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Taco Bell Burrito Supreme Beef,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Taco Bell Crunchy Taco,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Taco Bell Crunchy Taco,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Taco Bueno Burrito,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Taco Bueno Burrito,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Taco Bueno Crunchy Taco,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Taco Bueno Crunchy Taco,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Woody's Grille Cheese Pizza,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Entrees and Snacks (Restaurant),Woody's Grille Cheese Pizza,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),365 Everyday Value Crinkle Cut Sweet Potato Fries (baked),40,2015,False,,40,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),365 Everyday Value Crinkle Cut Sweet Potato Fries (baked),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),365 Everyday Value Crinkle Cut Sweet Potato Fries (fried),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),365 Everyday Value Crinkle Cut Sweet Potato Fries (fried),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia 98% Fat Free Smart Classics Roasted Crinkle Cut Fries (baked),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia 98% Fat Free Smart Classics Roasted Crinkle Cut Fries (baked),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia 98% Fat Free Smart Classics Roasted Crinkle Cut Fries (fried),150,2015,False,,150,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia 98% Fat Free Smart Classics Roasted Crinkle Cut Fries (fried),70,2015,False,,70,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia Rib Cut BBQ Sweet Potato Fries With Skin On (baked),10,2015,False,,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia Rib Cut BBQ Sweet Potato Fries With Skin On (baked),20,2015,False,,20,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia Rib Cut BBQ Sweet Potato Fries With Skin On (fried),20,2015,False,,20,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia Rib Cut BBQ Sweet Potato Fries With Skin On (fried),20,2015,False,,20,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia Sweet Potato fries (baked),80,2015,False,,80,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia Sweet Potato fries (baked),160,2015,False,,160,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia Sweet Potato Fries Sea Salt (fried),60,2015,False,,60,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia Sweet Potato Fries Sea Salt (fried),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia Sweet Potato Puffs (baked),70,2015,False,,70,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia Sweet Potato Puffs (baked),50,2015,False,,50,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia Sweet Potato Puffs (fried),60,2015,False,,60,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Alexia Sweet Potato Puffs (fried),120,2015,False,,120,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Earthbound Farm Roasted Organic Sweet Potato Slices Sea Salt & Olive Oil (baked),130,2015,False,,130,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Earthbound Farm Roasted Organic Sweet Potato Slices Sea Salt & Olive Oil (baked),70,2015,False,,70,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Earthbound Farm Roasted Organic Sweet Potato Slices Sea Salt & Olive Oil (panfried),90,2015,False,,90,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Earthbound Farm Roasted Organic Sweet Potato Slices Sea Salt & Olive Oil (panfried),20,2015,False,,20,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand Extra Crispy Crinkle Cut French Fried Potatoes (baked),100,2015,False,,100,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand Extra Crispy Crinkle Cut French Fried Potatoes (baked),90,2015,False,,90,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand Extra Crispy Fried Potatoes (fried),70,2015,False,,70,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand Extra Crispy Fried Potatoes (fried),60,2015,False,,60,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand O'Brien Style Hash Browns (fried),250,2015,False,,250,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand O'Brien Style Hash Browns (fried),1290,2015,False,,1290,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand Seasoned Fries (baked),70,2015,False,,70,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand Seasoned Fries (fried),110,2015,False,,110,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand Seasoned Fries (fried),100,2015,False,,100,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand Tater Bites (baked),400,2015,False,,400,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand Tater Bites (baked),280,2015,False,,280,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand Tater Bites (fried),250,2015,False,,250,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Giant Brand Tater Bites (fried),390,2015,False,,390,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),McCain Baby Cakes Hash Browns (baked) ,353,2015,False,,353,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),McCain Baby Cakes Hash Browns (fried),200,2015,False,,200,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),McCain Craft Beer Batter Fries (baked),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),McCain Craft Beer Batter Fries (baked),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),McCain Craft Beer Battered Potatoes -- Thin Cut Fries (fried),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),McCain Craft Beer Battered Potatoes -- Thin Cut Fries (fried),30,2015,False,,30,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),McCain Home Style Baby Cakes Hash Browns (baked),420,2015,False,,420,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),McCain Home Style Baby Cakes Hash Browns (fried),280,2015,False,,280,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Nathan's Famous Jumbo Crinkle Cut French Fries! (baked),410,2015,False,,410,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Nathan's Famous Jumbo Crinkle Cut French Fries! (baked),260,2015,False,,260,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Nathan's Famous Jumbo Crinkle Cut French Fries! (fried),1330,2015,False,,1330,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Nathan's Famous Jumbo Crinkle Cut French Fries! (fried),1220,2015,False,,1220,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Diced Hash Brown Potatoes (fried),230,2015,False,,230,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Diced Hash Brown Potatoes (fried),430,2015,False,,430,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Golden Fries (baked),180,2015,False,,180,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Golden Fries (baked),210,2015,False,,210,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Golden Fries (fried),120,2015,False,,120,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Golden Fries (fried),70,2015,False,,70,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Mini Tater Tots (baked),470,2015,False,,470,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Mini Tater Tots (baked),380,2015,False,,380,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Mini Tater Tots (fried) ,1170,2015,False,,1170,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Mini Tater Tots (fried) ,853,2015,False,,853,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Shredded Hash Brown Potatoes (fried),610,2015,False,,610,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Shredded Hash Brown Potatoes (fried),610,2015,False,,610,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Sweet Potato Straight Fries (baked),150,2015,False,,150,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Sweet Potato Straight Fries (baked),380,2015,False,,380,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Sweet Potato Straight Fries (fried),10,2015,False,,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Sweet Potato Straight Fries (fried),30,2015,False,,30,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Tater Tots (baked),270,2015,False,,270,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Tater Tots (baked),310,2015,False,,310,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Tater Tots (fried),180,2015,False,,180,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Tater Tots (fried),170,2015,False,,170,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Waffle Fries (baked),120,2015,False,,120,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Waffle Fries (baked),90,2015,False,,90,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Waffle Fries (fried),60,2015,False,,60,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Ore Ida Waffle Fries (fried),30,2015,False,,30,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Red Robin Seasoned Steak Fries (baked),70,2015,False,,70,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Red Robin Seasoned Steak Fries (baked),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Red Robin Seasoned Steak Fries (fried),60,2015,False,,60,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Red Robin Seasoned Steak Fries (fried),100,2015,False,,100,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Stahlbush Island Farms Sweet Potato (Fresh Frozen) (baked),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Stahlbush Island Farms Sweet Potato (Fresh Frozen) (baked),20,2015,False,,20,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Stahlbush Island Farms Sweet Potato (Fresh Frozen) (pan fried),50,2015,False,,50,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Stahlbush Island Farms Sweet Potato (Fresh Frozen) (pan fried),40,2015,False,,40,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Wegmans Chipotle Sweet Potato Fries (baked),80,2015,False,,80,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Wegmans Chipotle Sweet Potato Fries (baked) ,53,2015,False,,53,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Wegmans Chipotle Sweet Potato Fries (fried) ,103,2015,False,,103,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Wegmans Chipotle Sweet Potato Fries (fried) ,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Wegmans Crinkle Cut Sweet Potato Fries (baked),10,2015,False,,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Wegmans Crinkle Cut Sweet Potato Fries (baked),40,2015,False,,40,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Wegmans Crinkle Cut Sweet Potato Fries (fried),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Wegmans Crinkle Cut Sweet Potato Fries (fried),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Wegmans Sweet Potato Fries (baked),10,2015,False,,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Wegmans Sweet Potato Fries (baked),30,2015,False,,30,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Wegmans Sweet Potato Fries (fried),30,2015,False,,30,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Consumer),Wegmans Sweet Potato Fries (fried),<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Applebee's French Fries,940,2015,False,,940,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Applebee's French Fries,840,2015,False,,840,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Applebee's Sweet Potato Fries,620,2015,False,,620,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Applebee's Sweet Potato Fries ,880,2015,False,,880,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Big Al's Gourmet Butter-Made Burgers Sweet Potato Fries,940,2015,False,,940,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Big Al's Gourmet Butter-Made Burgers Sweet Potato Fries,760,2015,False,,760,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Braum's Crinkle Cut French Fries ,190,2015,False,,190,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Braum's Crinkle Cut French Fries ,250,2015,False,,250,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Colton's Steak House Baked Potato,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Colton's Steak House Baked Potato,200,2015,False,,200,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Colton's Steak House Baked Sweet Potato,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Colton's Steak House Baked Sweet Potato,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Colton's Steak House Sweet Potato Fries,640,2015,False,,640,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Colton's Steak House Sweet Potato Fries,240,2015,False,,240,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Colton's Steak House Trail Potatoes Potato Skins,500,2015,False,,500,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Colton's Steak House Trail Potatoes Potato Skins,1440,2015,False,,1440,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Cracker Barrel Hash Browns ,460,2015,False,,460,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Cracker Barrel Hash Browns ,270,2015,False,,270,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Dixie Cafe Baked Potato ,110,2015,False,,110,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Dixie Cafe Baked Potato ,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Dixie Cafe French Fries ,260,2015,False,,260,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Dixie Cafe French Fries ,290,2015,False,,290,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Golden Corral Baked Potato,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Golden Corral Baked Potato,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Grub Burger Bar Sweet Potato Fries ,760,2015,False,,760,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Grub Burger Bar Sweet Potato Fries ,1020,2015,False,,1020,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Huddle House French Fries,280,2015,False,,280,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Huddle House French Fries,260,2015,False,,260,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),IHOP French Fries,560,2015,False,,560,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),IHOP French Fries,440,2015,False,,440,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),IHOP Hash Browns,1090,2015,False,,1090,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),IHOP Hash Browns,620,2015,False,,620,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),J&J's Scoreboard Bar & Grill Potato Skins,550,2015,False,,550,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),J&J's Scoreboard Bar & Grill Potato Skins,780,2015,False,,780,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),J&J's Scoreboard Bar & Grill Sweet Potato Tots ,700,2015,False,,700,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),J&J's Scoreboard Bar & Grill Sweet Potato Tots ,280,2015,False,,280,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Logan's Road House Loaded Potato Skins,1330,2015,False,,1330,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Logan's Road House Loaded Potato Skins,380,2015,False,,380,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Logan's Roadhouse Baked Potato,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Logan's Roadhouse Baked Potato,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Logan's Roadhouse Baked Sweet Potato,250,2015,False,,250,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Logan's Roadhouse Baked Sweet Potato,130,2015,False,,130,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Long Horn Steakhouse Sweet Potato,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Long Horn Steakhouse Sweet Potato,70,2015,False,,70,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Outback Steakhouse Aussie Fries ,940,2015,False,,940,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Outback Steakhouse Aussie Fries ,480,2015,False,,480,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Outback Steakhouse Sweet Potato with Honey Butter & Brown Sugar,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Outback Steakhouse Sweet Potato with Honey Butter & Brown Sugar,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Perkins Restaurant & Bakery Baked Potato,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Perkins Restaurant & Bakery Baked Potato,150,2015,False,,150,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Perkins Restaurant & Bakery Hash Browns,310,2015,False,,310,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Perkins Restaurant & Bakery Hash Browns,410,2015,False,,410,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Red Robin Sweet Potato Fries ,640,2015,False,,640,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Red Robin Sweet Potato Fries ,1030,2015,False,,1030,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Red Robin Sweet Potato Fries ,560,2015,False,,560,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Red Robin Sweet Potato Fries ,640,2015,False,,640,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Smashburger Sweet Potato Fries ,700,2015,False,,700,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Smashburger Sweet Potato Fries ,860,2015,False,,860,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Smokin' Joes Sweet Potato Fries ,150,2015,False,,150,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Smokin' Joes Sweet Potato Fries ,190,2015,False,,190,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Sonic Natural-Cut Fries,930,2015,False,,930,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Sonic Natural-Cut Fries,530,2015,False,,530,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Texas Land & Cattle Steakhouse Baked Sweet Potato,300,2015,False,,300,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Texas Land & Cattle Steakhouse Baked Sweet Potato,230,2015,False,,230,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Texas Land & Cattle Steakhouse Baked Sweet Potato,293,2015,False,,293,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Tuttle's French Fries,370,2015,False,,370,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Tuttle's French Fries,310,2015,False,,310,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Tuttle's Sweet Potato Fries ,190,2015,False,,190,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Tuttle's Sweet Potato Fries ,370,2015,False,,370,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Village Inn Hash Browns ,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Village Inn Hash Browns ,320,2015,False,,320,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Waffle House Hash Browns,460,2015,False,,460,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Waffle House Hash Browns,560,2015,False,,560,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Woody's Grille Seasoned Waffle Fries,490,2015,False,,490,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Woody's Grille Seasoned Waffle Fries,1260,2015,False,,1260,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Woody's Grille Sweet Potato Fries ,500,2015,False,,500,10.0,FDA_individual_products_xlsx
+French Fries and Other Potato Foods (Restaurant and Take-Out),Woody's Grille Sweet Potato Fries ,610,2015,False,,610,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Banquet Turkey Pot Pie ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Banquet Turkey Pot Pie ,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Barney's Egg Rolls,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Barney's Egg Rolls,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Bertolli Stuffed Shells Alla Vodka,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Bertolli Stuffed Shells Alla Vodka,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Bertolli Torta Italian Sausage,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Bertolli Torta Italian Sausage,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Blake's Shepherd's Pie,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Blake's Shepherd's Pie,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,"Bob Evans Burritos Sausage, Egg & Cheese with Potatoes, Onions & Green Peppers",30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,"Bob Evans Burritos Sausage, Egg & Cheese with Potatoes, Onions & Green Peppers",40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Celeste Original Cheese Pizza,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Celeste Original Cheese Pizza,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,DiGiorno Pizza Traditional Crust Four Cheese,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,DiGiorno Pizza Traditional Crust Four Cheese,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,El Monterey Beef & Cheese Burritos,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,El Monterey Beef & Cheese Burritos,13,2015,False,,13,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,El Monterey Beef & Cheese Taquitos,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,El Monterey Beef & Cheese Taquitos,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,"El Monterey Chicken, Rice & Beans Burritos",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,"El Monterey Chicken, Rice & Beans Burritos",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,"El Monterey Signature Egg, Sausage, & Cheese Burritos",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,"El Monterey Signature Egg, Sausage, & Cheese Burritos",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Farm Rich Buffalo Style Boneless Chicken Bites,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Farm Rich Buffalo Style Boneless Chicken Bites,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Giant Brand Crispy Breaded Fish Sticks,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Giant Brand Crispy Breaded Fish Sticks,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Giant Brand Individual Cheese Pizza,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Giant Brand Individual Cheese Pizza,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Giant Brand Macaroni & Cheese Bites,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Giant Brand Macaroni & Cheese Bites,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Giant Brand Thin Crust Pizza,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Giant Brand Thin Crust Pizza,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Giant Brand World Menu Shrimp Spring Rolls,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Giant Brand World Menu Shrimp Spring Rolls,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Gorton's Fish Tenders Original Batter,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Gorton's Fish Tenders Original Batter,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Hot Pockets Applewood Bacon Egg & Cheese,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Hot Pockets Applewood Bacon Egg & Cheese,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,"Hot Pockets Chicken, Broccoli & Cheddar",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,"Hot Pockets Chicken, Broccoli & Cheddar",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Hot Pockets Five Cheese Pizza,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Hot Pockets Five Cheese Pizza,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Hot Pockets Hickory Ham & Cheddar,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Hot Pockets Hickory Ham & Cheddar,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Hot Pockets Meatballs & Mozzarella,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Hot Pockets Meatballs & Mozzarella,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Kidfresh Super Duper Chicken Nuggets,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Kidfresh Super Duper Chicken Nuggets,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Lean Cuisine Simple Favorites Classic Five Cheese Lasagna,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Lean Cuisine Simple Favorites Classic Five Cheese Lasagna,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Lean Pockets Applewood Bacon Egg & Cheese,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Lean Pockets Applewood Bacon Egg & Cheese,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Marie Callender’s Steak & Roasted Potatoes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Marie Callender’s Steak & Roasted Potatoes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Marie Callender's Cheesy Bacon & Egg Pie,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Marie Callender's Cheesy Bacon & Egg Pie,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Marie Callender's Chicken Pot Pie,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Marie Callender's Chicken Pot Pie,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Marie Callender's Grilled Chicken Alfredo Bake,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Marie Callender's Grilled Chicken Alfredo Bake,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Newman's Own Thin & Crispy Four Cheese Pizza,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Newman's Own Thin & Crispy Four Cheese Pizza,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,P.F. Chang's Home Menu Vegetable Mini Egg Rolls,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,P.F. Chang's Home Menu Vegetable Mini Egg Rolls,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Pillsbury Toaster Scrambles Sausage,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Pillsbury Toaster Scrambles Sausage,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,State Fair Classic Corn Dogs,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,State Fair Classic Corn Dogs,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Stouffer’s Classics Tuna Noodle Casserole ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Stouffer’s Classics Tuna Noodle Casserole ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Stouffer’s Rigatoni With Chicken & Pesto ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Stouffer’s Rigatoni With Chicken & Pesto ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Stouffer's Classics Five Cheese Lasagna ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Stouffer's Classics Five Cheese Lasagna ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Stouffer's Classics Lasagna Italiano,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Stouffer's Classics Lasagna Italiano,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Stouffer's Classics Vegetable Lasagna,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Stouffer's Classics Vegetable Lasagna,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Stouffer's White Meat Chicken Pot Pie ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Stouffer's White Meat Chicken Pot Pie ,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,T.G.I Friday's Mozzarella Sticks,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,T.G.I Friday's Mozzarella Sticks,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Tina's Spicy Bean & Cheese Burrito,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Tina's Spicy Bean & Cheese Burrito,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Totino's Pizza Rolls Cheese,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Totino's Pizza Rolls Cheese,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Trident Seafoods Breaded Pacific Flounder,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Trident Seafoods Breaded Pacific Flounder,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Tyson Any'tizers Chicken Fries Homestyle,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Frozen Entrees and Snacks,Tyson Any'tizers Chicken Fries Homestyle,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Infant Foods,"Beech-Nut  Stage 2 Banana, Orange & Pineapple",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,"Beech-Nut  Stage 2 Banana, Orange & Pineapple",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Beech-Nut Classics Stage 2 Corn & Sweet Potato,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Beech-Nut Classics Stage 2 Corn & Sweet Potato,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Comforts for Toddler Strawberry Yogurt Puffs,110,2015,False,,110,10.0,FDA_individual_products_xlsx
+Infant Foods,Comforts for Toddler Strawberry Yogurt Puffs,730,2015,False,,730,10.0,FDA_individual_products_xlsx
+Infant Foods,Earth's Best Organic Apple Peach Oatmeal Fruit & Grain Puree,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Earth's Best Organic Apple Peach Oatmeal Fruit & Grain Puree,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Earth's Best Organic Stage 2 Apples & Apricots,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Earth's Best Organic Stage 2 Apples & Apricots,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Earth's Best Organic Stage 2 Carrots,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Earth's Best Organic Stage 2 Carrots,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Earth's Best Organic Sweet Potato Apple Baby Food Puree,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Earth's Best Organic Sweet Potato Apple Baby Food Puree,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Ella's Kitchen Apples + Strawberries,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Ella's Kitchen Apples + Strawberries,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Ella's Kitchen Pears Peas + Broccoli,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Ella's Kitchen Pears Peas + Broccoli,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Ella's Kitchen Toddler Oat + Honey Cookies,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Infant Foods,Ella's Kitchen Toddler Oat + Honey Cookies,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Infant Foods,Full Circle Organic Stage 2 Mixed Vegetables,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Infant Foods,Full Circle Organic Stage 2 Mixed Vegetables,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Infant Foods,Gerber 1st Foods Sweet Potatoes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Gerber 1st Foods Sweet Potatoes,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Gerber 2nd Foods Pears,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Gerber 2nd Foods Pears,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Gerber Graduates Lil' Biscuits Vanilla Wheat,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Gerber Graduates Lil' Biscuits Vanilla Wheat,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Gerber Graduates Puffs Peach,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Infant Foods,Gerber Graduates Puffs Peach,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Infant Foods,Happy Baby Gentle Teethers Banana and Sweet Potato ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Happy Baby Gentle Teethers Banana and Sweet Potato ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Happy Baby Gentle Teethers Blueberry & Purple Carrot Teething Wafers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Happy Baby Gentle Teethers Blueberry & Purple Carrot Teething Wafers,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Happy Baby Organic Puffs Purple Carrot & Blueberry  ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Happy Baby Organic Puffs Purple Carrot & Blueberry  ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Happy Tot Best Friends Toddler Cookies Chocolate Pumpkin ,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Infant Foods,Happy Tot Best Friends Toddler Cookies Chocolate Pumpkin ,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Infant Foods,"Happytot Sweet Potato, Apple, Carrot & Cinnamon",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,"Happytot Sweet Potato, Apple, Carrot & Cinnamon",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Hot-Kid Baby Mum-Mum Apple Rice Rusks,410,2015,False,,410,10.0,FDA_individual_products_xlsx
+Infant Foods,Hot-Kid Baby Mum-Mum Apple Rice Rusks,320,2015,False,,320,10.0,FDA_individual_products_xlsx
+Infant Foods,Meijer Baby Apple Rice Rusks,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Meijer Baby Apple Rice Rusks,27,2015,False,,27,10.0,FDA_individual_products_xlsx
+Infant Foods,Meijer Baby Little Puffs Banana,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Infant Foods,Meijer Baby Little Puffs Banana,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,O Organics Stage 2 Applesauce,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,O Organics Stage 2 Applesauce,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,O Organics Stage 2 Summer Vegetables,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,O Organics Stage 2 Summer Vegetables,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Parent's Choice Toddler Baked Graham Cookies Apple,420,2015,False,,420,10.0,FDA_individual_products_xlsx
+Infant Foods,Parent's Choice Toddler Baked Graham Cookies Apple,257,2015,False,,257,10.0,FDA_individual_products_xlsx
+Infant Foods,"Parent's Choice Toddler Squeezable Fruit Banana, Apple & Blueberry",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,"Parent's Choice Toddler Squeezable Fruit Banana, Apple & Blueberry",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Plum Organics Just Mangos Organic Stage 1 Baby Food,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Plum Organics Just Mangos Organic Stage 1 Baby Food,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Plum Organics Little Yums Organic Teething Wafers Pumpkin & Banana,220,2015,False,,220,10.0,FDA_individual_products_xlsx
+Infant Foods,Plum Organics Little Yums Organic Teething Wafers Pumpkin & Banana,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Infant Foods,Plum Organics Super Puffs Blueberry & Purple Sweet Potato,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Plum Organics Super Puffs Blueberry & Purple Sweet Potato,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,"Sprout Organic Baby Food Stage 2 Sweet Potato, White Beans & Cinnamon",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,"Sprout Organic Baby Food Stage 2 Sweet Potato, White Beans & Cinnamon",20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Infant Foods,Tippy Toes Stage 2 Apple Banana ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Tippy Toes Stage 2 Apple Banana ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Tippy Toes Stage 2 Apple Pear Banana ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Tippy Toes Stage 2 Apple Pear Banana ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Wild Harvest Organic Stage 2 Sweet Potatoes ,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Infant Foods,Wild Harvest Organic Stage 2 Sweet Potatoes ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Great Value Hazelnut Spread,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Great Value Hazelnut Spread,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,I.M. Healthy Creamy Soy Nut Butter,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,I.M. Healthy Creamy Soy Nut Butter,13,2015,False,,13,10.0,FDA_individual_products_xlsx
+Nut Butter,Jif Almond Butter Creamy,570,2015,False,,570,10.0,FDA_individual_products_xlsx
+Nut Butter,Jif Almond Butter Creamy,450,2015,False,,450,10.0,FDA_individual_products_xlsx
+Nut Butter,Jif Creamy Peanut Butter,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Nut Butter,Jif Creamy Peanut Butter,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Nut Butter,Kroger Creamy Almond Butter,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Kroger Creamy Almond Butter,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Kroger Creamy Hazelnut Spread with Cocoa ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Kroger Creamy Hazelnut Spread with Cocoa ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Maisie Jane's Smooth Almond Butter,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Nut Butter,Maisie Jane's Smooth Almond Butter,70,2015,False,,70,10.0,FDA_individual_products_xlsx
+Nut Butter,MaraNatha Sunflower Seed Butter,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Nutella Hazelnut Spread with Cocoa,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Nutella Hazelnut Spread with Cocoa,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Peter Pan 100% Natural Creamy Peanut Butter Spread,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Peter Pan 100% Natural Creamy Peanut Butter Spread,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Simple Truth Organic No Stir Creamy Peanut Butter,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Simple Truth Organic No Stir Creamy Peanut Butter,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Skippy Natural Creamy Peanut Butter Spread,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Nut Butter,Skippy Natural Creamy Peanut Butter Spread,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,SunButter Sunflower Spread,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,SunButter Sunflower Spread,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Wowbutter Creamy Toasted Soy Spread,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nut Butter,Wowbutter Creamy Toasted Soy Spread,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,365 Everyday Value Pitted Ripe Green Olives Medium,43,2015,False,,43,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Always Save Mixed Nuts,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Always Save Mixed Nuts,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Always Save Raisins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Always Save Raisins,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,"Archer Farms Deluxe Roasted Mixed Nuts (Almonds, Cashews, Brazil Nuts, Hazelnuts, & Pecans)",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,"Archer Farms Deluxe Roasted Mixed Nuts (Almonds, Cashews, Brazil Nuts, Hazelnuts, & Pecans)",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Best Choice Dry Roasted Peanuts Salted,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Best Choice Dry Roasted Peanuts Salted,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Best Choice Honey Roasted Peanuts,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Best Choice Honey Roasted Peanuts,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Best Choice Large Pitted Ripe Olives,240,2015,False,,240,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Best Choice Large Pitted Ripe Olives,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Best Choice Natural Pecan Halves,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Best Choice Natural Pecan Halves,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Blue Diamond Almonds Whole Natural,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Blue Diamond Almonds Whole Natural,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Blue Diamond Oven Roasted Almonds Sea Salt,160,2015,False,,160,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Blue Diamond Oven Roasted Almonds Sea Salt,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Fisher Chef's Naturals Pecan Halves,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Fisher Chef's Naturals Pecan Halves,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Fisher Chef's Naturals Raw Peanuts,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Fisher Chef's Naturals Raw Peanuts,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Fisher Chef's Naturals Whole Natural Almonds ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Fisher Chef's Naturals Whole Natural Almonds ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Graber Olives,70,2015,False,,70,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Graber Olives,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value All Natural Dried Cranberries,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value All Natural Dried Cranberries,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Almonds Roasted & Salted With Sea Salt,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Almonds Roasted & Salted With Sea Salt,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Almonds Whole Natural,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Almonds Whole Natural,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value California-Style Sliced Ripe Olives,340,2015,False,,340,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value California-Style Sliced Ripe Olives,290,2015,False,,290,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Dried Apricots,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Dried Apricots,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Honey Roasted Peanuts,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Honey Roasted Peanuts,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Manzanilla Olives Stuffed with Minced Pimento,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Manzanilla Olives Stuffed with Minced Pimento,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Pitted Dried Prunes,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Pitted Dried Prunes,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Seedless California Raisins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Seedless California Raisins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Unsalted Peanuts Dry Roasted,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Great Value Unsalted Peanuts Dry Roasted,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Hines Nut Co. Pecans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Hines Nut Co. Pecans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,HyVee Raw Spanish Peanuts,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,HyVee Raw Spanish Peanuts,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Lindsay California Ripe Pitted Olives Large,500,2015,False,,500,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Lindsay California Ripe Pitted Olives Large,230,2015,False,,230,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Lindsay Naturals California Green Olives ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Lindsay Naturals California Green Olives ,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Mario Pimiento Stuffed Spanish Olives,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Mario Pimiento Stuffed Spanish Olives,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Meijer Stuffed Manzanilla Olives with Minced Pimiento Thrown,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Meijer Stuffed Manzanilla Olives with Minced Pimiento Thrown,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Meijer Stuffed Queen Olives with Minced Pimiento Placed,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Meijer Stuffed Queen Olives with Minced Pimiento Placed,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Musco Family Olive Co. Early California Fresh Cured Green Ripe Medium Pitted California Olives,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Musco Family Olive Co. Early California Fresh Cured Green Ripe Medium Pitted California Olives,200,2015,False,,200,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Musco Family Olive Co. Early California Medium Pitted California Ripe Olives,180,2015,False,,180,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Musco Family Olive Co. Early California Medium Pitted California Ripe Olives,290,2015,False,,290,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Musco Family Olive Co. Early California Pimento Stuffed Manzanilla Olives,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Musco Family Olive Co. Early California Pimento Stuffed Manzanilla Olives,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Nature's Harvest Whole Pitted Dates,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Nature's Harvest Whole Pitted Dates,110,2015,False,,110,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Nice! Dried Cranberries,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Nice! Dried Cranberries,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Nice! Large Olives Ripe & Pitted,450,2015,False,,450,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Nice! Large Olives Ripe & Pitted,210,2015,False,,210,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Planters Dry Roasted Peanuts,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Planters Dry Roasted Peanuts,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Planters Honey Roasted Peanuts Dry Roasted,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Planters Honey Roasted Peanuts Dry Roasted,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,"Planters Mixed Nuts (Peanuts, Cashews, Almonds, Brazil Nuts, Pecans)",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,"Planters Mixed Nuts (Peanuts, Cashews, Almonds, Brazil Nuts, Pecans)",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Roland Whole Kalamata Olives ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Roland Whole Kalamata Olives ,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Sun-Maid California Pitted Prunes,70,2015,False,,70,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Sun-Maid California Pitted Prunes,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Sun-Maid Mediterranean Apricots,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Sun-Maid Mediterranean Apricots,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Sun-Maid Natural California Raisins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Sun-Maid Natural California Raisins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Sun-Maid Natural Deglet Noor Pitted Dates,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Sun-Maid Natural Deglet Noor Pitted Dates,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Sunsweet Deglet Noor Dates Pitted,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Sunsweet Deglet Noor Dates Pitted,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Sunsweet Prunes Pitted,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Sunsweet Prunes Pitted,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,SunTree Raw Spanish Peanuts,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,SunTree Raw Spanish Peanuts,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Superior Nut Company Honey Roasted Pecans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Superior Nut Company Honey Roasted Pecans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Trader Joe's Ripe Medium Green Pitted Olives,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Trader Joe's Ripe Medium Green Pitted Olives,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Valued Naturals Dried Apricots,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Valued Naturals Dried Apricots,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Valued Naturals Dried Cranberries,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Valued Naturals Dried Cranberries,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Wonderful Roasted & Salted Almonds,150,2015,False,,150,10.0,FDA_individual_products_xlsx
+Nuts and Fruits,Wonderful Roasted & Salted Almonds,130,2015,False,,130,10.0,FDA_individual_products_xlsx
+Potato Chips,Always Save Original Potato Chips,350,2015,False,,350,10.0,FDA_individual_products_xlsx
+Potato Chips,Always Save Original Potato Chips,720,2015,False,,720,10.0,FDA_individual_products_xlsx
+Potato Chips,Better Made Potato Chips Original,1370,2015,False,,1370,10.0,FDA_individual_products_xlsx
+Potato Chips,Better Made Potato Chips Original,820,2015,False,,820,10.0,FDA_individual_products_xlsx
+Potato Chips,Cape Cod Kettle Cooked Potato Chips Original,220,2015,False,,220,10.0,FDA_individual_products_xlsx
+Potato Chips,Cape Cod Kettle Cooked Potato Chips Original,140,2015,False,,140,10.0,FDA_individual_products_xlsx
+Potato Chips,Cape Cod Kettle Cooked Potato Chips Original ,210,2015,False,,210,10.0,FDA_individual_products_xlsx
+Potato Chips,Cape Cod Kettle Cooked Potato Chips Original ,190,2015,False,,190,10.0,FDA_individual_products_xlsx
+Potato Chips,Clover Valley Ripple Cut Potato Chips,190,2015,False,,190,10.0,FDA_individual_products_xlsx
+Potato Chips,Clover Valley Ripple Cut Potato Chips,460,2015,False,,460,10.0,FDA_individual_products_xlsx
+Potato Chips,Great Value Original Potato Chips,760,2015,False,,760,10.0,FDA_individual_products_xlsx
+Potato Chips,Great Value Original Potato Chips,410,2015,False,,410,10.0,FDA_individual_products_xlsx
+Potato Chips,Great Value Original Potato Chips,490,2015,False,,490,10.0,FDA_individual_products_xlsx
+Potato Chips,Guy's Original Potato Chips,460,2015,False,,460,10.0,FDA_individual_products_xlsx
+Potato Chips,Guy's Original Potato Chips,780,2015,False,,780,10.0,FDA_individual_products_xlsx
+Potato Chips,Kettle Brand Real Sliced Potatoes Sea Salt,310,2015,False,,310,10.0,FDA_individual_products_xlsx
+Potato Chips,Kettle Brand Real Sliced Potatoes Sea Salt,430,2015,False,,430,10.0,FDA_individual_products_xlsx
+Potato Chips,Kiddylicious Sweet Potato Crisps,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Potato Chips,Kiddylicious Sweet Potato Crisps,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Potato Chips,Lay's Classic Potato Chips,260,2015,False,,260,10.0,FDA_individual_products_xlsx
+Potato Chips,Lay's Classic Potato Chips,1410,2015,False,,1410,10.0,FDA_individual_products_xlsx
+Potato Chips,Lay's Stax Potato Crisps Original,360,2015,False,,360,10.0,FDA_individual_products_xlsx
+Potato Chips,Lay's Stax Potato Crisps Original,530,2015,False,,530,10.0,FDA_individual_products_xlsx
+Potato Chips,Lunds & Byerlys Kettle Chips Traditional,270,2015,False,,270,10.0,FDA_individual_products_xlsx
+Potato Chips,Lunds & Byerlys Kettle Chips Traditional,290,2015,False,,290,10.0,FDA_individual_products_xlsx
+Potato Chips,Magic Original Potato Chips,330,2015,False,,330,10.0,FDA_individual_products_xlsx
+Potato Chips,Michael Season's Thin & Crispy Lightly Salted Potato Chips,1230,2015,False,,1230,10.0,FDA_individual_products_xlsx
+Potato Chips,Michael Season's Thin & Crispy Lightly Salted Potato Chips,920,2015,False,,920,10.0,FDA_individual_products_xlsx
+Potato Chips,MiCostenita Papitas Casera Homemade Potatoes,1770,2015,False,,1770,10.0,FDA_individual_products_xlsx
+Potato Chips,MiCostenita Papitas Casera Homemade Potatoes,1280,2015,False,,1280,10.0,FDA_individual_products_xlsx
+Potato Chips,Munchos Potato Crisps,580,2015,False,,580,10.0,FDA_individual_products_xlsx
+Potato Chips,Old Dutch Potato Chips Original,360,2015,False,,360,10.0,FDA_individual_products_xlsx
+Potato Chips,Old Dutch Potato Chips Original,340,2015,False,,340,10.0,FDA_individual_products_xlsx
+Potato Chips,Pringles Original Potato Crisps,570,2015,False,,570,10.0,FDA_individual_products_xlsx
+Potato Chips,Ruffles Potato Chips Original,140,2015,False,,140,10.0,FDA_individual_products_xlsx
+Potato Chips,Ruffles Potato Chips Original,170,2015,False,,170,10.0,FDA_individual_products_xlsx
+Potato Chips,Sweet Potato Chips with Sea Salt Crinkle Cut,8440,2015,False,,8440,10.0,FDA_individual_products_xlsx
+Potato Chips,Terra Sweet Potato Chips No Salt,260,2015,False,,260,10.0,FDA_individual_products_xlsx
+Potato Chips,Tom's Original Potato Chips,420,2015,False,,420,10.0,FDA_individual_products_xlsx
+Potato Chips,Tom's Original Potato Chips,380,2015,False,,380,10.0,FDA_individual_products_xlsx
+Potato Chips,Wise All Natural Potato Chips,600,2015,False,,600,10.0,FDA_individual_products_xlsx
+Potato Chips,Wise All Natural Potato Chips,340,2015,False,,340,10.0,FDA_individual_products_xlsx
+Pretzels,Always Save Mini Twist Pretzels,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Pretzels,Always Save Mini Twist Pretzels,140,2015,False,,140,10.0,FDA_individual_products_xlsx
+Pretzels,Beigel Beigel Pretzels Sesame Rings  ,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Pretzels,Beigel Beigel Pretzels Sesame Rings  ,120,2015,False,,120,10.0,FDA_individual_products_xlsx
+Pretzels,Great Value Pretzel Sticks,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Pretzels,Great Value Pretzel Sticks,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Pretzels,Kroger Pretzel Haus Stick Pretzels,130,2015,False,,130,10.0,FDA_individual_products_xlsx
+Pretzels,Nice! Mini Twist Pretzels,110,2015,False,,110,10.0,FDA_individual_products_xlsx
+Pretzels,Nice! Mini Twist Pretzels,110,2015,False,,110,10.0,FDA_individual_products_xlsx
+Pretzels,Publix Thin Stick Pretzels,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Pretzels,Rold Gold Pretzel Sticks,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Pretzels,Shultz Stick Pretzels,70,2015,False,,70,10.0,FDA_individual_products_xlsx
+Pretzels,Snyder's of Hanover Sticks Pretzels,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Pretzels,Wild Oats Marketplace Oat Bran Pretzel Sticks,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Pretzels,Wild Oats Marketplace Oat Bran Pretzel Sticks,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Ara Real Plantain Chips,740,2015,False,,740,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Baken-Ets Traditional Fried Pork Skins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Baken-Ets Traditional Fried Pork Skins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Beanitos Original Black Bean Chips with Sea Salt,103,2015,False,,103,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Boulder Canyon Rice & Bean Snack Chips with Adzuki Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Boulder Canyon Rice & Bean Snack Chips with Adzuki Beans,70,2015,False,,70,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Calbee Saya Snow Pea Crisps Original,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Calbee Saya Snow Pea Crisps Original,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Calbee Shrimp Chips Baked,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Calbee Shrimp Chips Baked,107,2015,False,,107,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Chifles Plantain Chips,320,2015,False,,320,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Del Ranchito Original Pork Rinds,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Eat Smart Snacks Veggie Crisps Sea Salt,200,2015,False,,200,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Eden Sea Vegetable Chips,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Eden Sea Vegetable Chips,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Giant Brand 94% Fat Free Butter Microwave Popcorn ,190,2015,False,,190,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Giant Brand 94% Fat Free Butter Microwave Popcorn ,400,2015,False,,400,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Giant Brand Mozzarella Sticks,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Giant Brand Mozzarella Sticks,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Good Health Veggie Chips Sea Salt,780,2015,False,,780,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Good Health Veggie Chips Sea Salt,1050,2015,False,,1050,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Goya Plantain Chips,170,2015,False,,170,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Grace Green Banana Chips,390,2015,False,,390,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Grace Green Banana Chips,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Grace Plantain Chips,360,2015,False,,360,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Jack Link's Original Beef Jerky,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Jack Link's Original Beef Jerky,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Jolly Time 100 Calorie Healthy Pop Kettle Microwave Popcorn,440,2015,False,,440,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Jolly Time 100 Calorie Healthy Pop Kettle Microwave Popcorn,530,2015,False,,530,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Kashi Caramelized Onion Hummus Crisps,57,2015,False,,57,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),La Tonita Pork Cracklins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),La Tonita Pork Cracklins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Levant Snack Foods Falafel Chips Original,240,2015,False,,240,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Levant Snack Foods Falafel Chips Original,500,2015,False,,500,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Mac's Fried Pork Skins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Mac's Fried Pork Skins,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Market Pantry Original Beef Jerky,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Market Pantry Original Beef Jerky,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Mayté Plantains Strips,130,2015,False,,130,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Mayté Plantains Strips,150,2015,False,,150,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Mediteranean Snacks Baked Lentil Chips Parmesan Garlic,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Mediteranean Snacks Baked Lentil Chips Parmesan Garlic,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),MiCostenita Wheat Pellets,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),MiCostenita Wheat Pellets,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Nabisco Wheat Thins Toasted Pita Original,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Nabisco Wheat Thins Toasted Pita Original,10,2015,False,,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Newman's Own Light Butter Microwave Popcorn,190,2015,False,,190,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Newman's Own Light Butter Microwave Popcorn,370,2015,False,,370,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Nongshim Shrimp Crackers,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Nonni's Thin Addictives Pistachio Almond Thins,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Nonni's Thin Addictives Pistachio Almond Thins,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Oberto All Natural Original Beef Jerky,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Oberto All Natural Original Beef Jerky,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Old London Bagel Chips Sea Salt,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Old London Bagel Chips Sea Salt,220,2015,False,,220,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Orville Redenbacher's Pour Over Movie Theater Butter Microwave Popcorn ,70,2015,False,,70,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Orville Redenbacher's Pour Over Movie Theater Butter Microwave Popcorn ,160,2015,False,,160,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),"Party-Tizers Fiesta Bean Dippin' Chips Black, Red & Adzuki Beans",<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Pop Secret Homestyle Butter Popcorn,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Pop Secret Homestyle Butter Popcorn,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Popchips Potato Sea Salt,3060,2015,False,,3060,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Popchips Potato Sea Salt,2890,2015,False,,2890,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Popcorn Indiana Aged White Cheddar Popcorn,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Popcorn Indiana Aged White Cheddar Popcorn,17,2015,False,,17,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Pop-Secret Movie Theater Butter Microwave Popcorn ,110,2015,False,,110,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Pop-Secret Movie Theater Butter Microwave Popcorn ,150,2015,False,,150,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Primizie Thick Cut Crispbreads Classic Italian 7-Herb Blend,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Primizie Thick Cut Crispbreads Classic Italian 7-Herb Blend,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Rudolph's Original Pork Rinds,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Rudolph's Original Pork Rinds,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Samai Plantain Chips Pacific Sea Salt,180,2015,False,,180,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Sensible Portions Garden Veggie Chips,150,2015,False,,150,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Sensible Portions Garden Veggie Chips,510,2015,False,,510,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Sensible Portions Garden Veggie Chips Sea Salt,320,2015,False,,320,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Sensible Portions Garden Veggie Chips Sea Salt,590,2015,False,,590,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Sensible Portions Garden Veggie Chips Sour Cream & Onion,160,2015,False,,160,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Simple Truth Vegetable Chips,300,2015,False,,300,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Simply 7 Hummus Chips Sea Salt,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Simply 7 Hummus Chips Sea Salt,70,2015,False,,70,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Simply Balanced Popcorn Lightly Salted,587,2015,False,,587,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Simply Balanced Popcorn Lightly Salted,100,2015,False,,100,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Skinny Pop Popcorn,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Skinny Pop Popcorn,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Slim Jim Original Smoked Snack Stick,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Slim Jim Original Smoked Snack Stick,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Smartfood Delight Air Popped Popcorn Sea Salt,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Smartfood Delight Air Popped Popcorn Sea Salt,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Soldanza Bananitos Lightly Salted Banana Chips,120,2015,False,,120,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Stacy's Pita Chips Simply Naked Sea Salt,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Stacy's Pita Chips Simply Naked Sea Salt,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Stark Smoki Flips,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Stobi Flips with Peanuts,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Sun Chips French Onion,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Sun Chips French Onion,70,2015,False,,70,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Terra Vegetable Chips Sea Salt,370,2015,False,,370,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),Terra Vegetable Chips Sea Salt,260,2015,False,,260,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),The Real Deal Snacks Veggie Chips Original,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),The Real Deal Snacks Veggie Chips Original,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),World Kitchens Old Fashioned Beef Jerky Natural Style,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Snack Foods (Miscellaneous),World Kitchens Old Fashioned Beef Jerky Natural Style,13,2015,False,,13,10.0,FDA_individual_products_xlsx
+Soup,Amy's Organic Soups Cream of Tomato Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Amy's Organic Soups Cream of Tomato Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Applebee's Tomato Basil,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Soup,Applebee's Tomato Basil,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Soup,Armour Chili with Beans Original,260,2015,False,,260,10.0,FDA_individual_products_xlsx
+Soup,Armour Chili with Beans Original,240,2015,False,,240,10.0,FDA_individual_products_xlsx
+Soup,Campbell's Chunky Old Fasioned Vegetable Beef Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Campbell's Chunky Old Fasioned Vegetable Beef Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Great Value Chunky Sirloin Burger Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Great Value Chunky Sirloin Burger Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Health Valley Café Black Bean Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Health Valley Café Black Bean Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Healthy Choice Country Vegetable Soup,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Soup,Healthy Choice Country Vegetable Soup,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Soup,Hormel Chili Chunky with Beans,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Soup,Hormel Chili Chunky with Beans,80,2015,False,,80,10.0,FDA_individual_products_xlsx
+Soup,Imagine Creamy Butternut Squash Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Imagine Creamy Butternut Squash Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Organic Full Circle Chicken Noodle Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Organic Full Circle Chicken Noodle Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Progresso Traditional 99% Fat Free Beef Barley Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Progresso Traditional Beef & Vegetable Soup,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Van Camp's Chili with Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Van Camp's Chili with Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Wolf Brand Chili with Beans,140,2015,False,,140,10.0,FDA_individual_products_xlsx
+Soup,Wolf Brand Chili with Beans,240,2015,False,,240,10.0,FDA_individual_products_xlsx
+Soup,Wolfgang Puck Free Range Chicken Soup with White & Wild Rice,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Wolfgang Puck Old Fashioned Potato Soup,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Soup,Steak n' Shake Original Chili with Beans,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Soup,Steak n' Shake Original Chili with Beans,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Always Save Big Dipper Corn Chips,410,2015,False,,410,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Always Save Big Dipper Corn Chips,310,2015,False,,310,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Calidad Corn Tortilla Chips,400,2015,False,,400,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Churrumais Fried Corn Strips Spicy Lemon,280,2015,False,,280,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Churrumais Fried Corn Strips Spicy Lemon,260,2015,False,,260,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Food Should Taste Good Multigrain Tortilla Chips,120,2015,False,,120,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Food Should Taste Good Multigrain Tortilla Chips,90,2015,False,,90,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Fritos Corn Chips,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Good & Delish Restaurant Style Multi-Grain Tortilla Chips,160,2015,False,,160,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Good & Delish Restaurant Style Multi-Grain Tortilla Chips,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Great Value Corn Chips,350,2015,False,,350,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Kroger Corn Chips Original,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Kroger Corn Chips Original,390,2015,False,,390,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Kroger Private Selection Multigrain Tortilla Chips,120,2015,False,,120,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Late July Sea Salt Multigrain Tortilla Chips,500,2015,False,,500,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Late July Sea Salt Multigrain Tortilla Chips,200,2015,False,,200,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Medallion Corn Chips Original Flavor,350,2015,False,,350,10.0,FDA_individual_products_xlsx
+Tortilla Chips,On the Border Cantina Thins Tortilla Chips,60,2015,False,,60,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Publix Restaurant Style Tortilla Chips,150,2015,False,,150,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Simply Balanced Organic Rolled Tortilla Chips 7 Seeds & Grains,590,2015,False,,590,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Simply Balanced Organic Rolled Tortilla Chips 7 Seeds & Grains,610,2015,False,,610,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Simply Sprouted Way Better Snacks Black Bean Corn Tortilla Chips,180,2015,False,,180,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Simply Sprouted Way Better Snacks Multi-Grain Corn Tortilla Chips,120,2015,False,,120,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Simply Sprouted Way Better Snacks Multi-Grain Corn Tortilla Chips,160,2015,False,,160,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Simply Sprouted Way Better Snacks Sweet Potato Corn Tortilla Chips,610,2015,False,,610,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Simply Sprouted Way Better Snacks Sweet Potato Corn Tortilla Chips,520,2015,False,,520,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Snyder's of Hanover Reduced Fat Restaurant Style Tortilla Chips,440,2015,False,,440,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Snyder's of Hanover Reduced Fat Restaurant Style Tortilla Chips,430,2015,False,,430,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Tostitos Cantina Traditional Tortilla Chips,250,2015,False,,250,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Tostitos Cantina Traditional Tortilla Chips,210,2015,False,,210,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Tostitos Multigrain Scoops,20,2015,False,,20,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Tostitos Multigrain Tortilla Chips,370,2015,False,,370,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Tostitos Multigrain Tortilla Chips,410,2015,False,,410,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Tostitos Roasted Garlic & Black Bean Tortilla Chips,30,2015,False,,30,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Tostitos Roasted Garlic & Black Bean Tortilla Chips,<10,2015,True,left,10,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Trader Joe's Quinoa and Black Bean Infused Tortilla Chips,50,2015,False,,50,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Trader Joe's Quinoa and Black Bean Infused Tortilla Chips,40,2015,False,,40,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Xochitl White Corn Chips,300,2015,False,,300,10.0,FDA_individual_products_xlsx
+Tortilla Chips,Xochitl White Corn Chips,340,2015,False,,340,10.0,FDA_individual_products_xlsx

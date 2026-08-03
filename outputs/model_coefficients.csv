@@ -1,0 +1,47 @@
+feature,coefficient
+intercept,1.5876378298096445
+potato_flag,0.14657763523602735
+wheat_flag,0.0695382594904659
+rye_flag,0.22152033591368406
+corn_flag,-0.01820153831971015
+oat_flag,-0.21178819903966328
+rice_flag,0.021629898956581135
+almond_flag,-0.12044062191546785
+coffee_flag,-0.49369233484436387
+first_asparagine_source_position,-0.2006025354709527
+reducing_sugar_flag,0.18166677756434152
+sucrose_only_flag,0.14060295675451978
+earliest_reducing_sugar_position,0.06713548851395981
+ammonium_bicarbonate_flag,0.1928450353143726
+sodium_bicarbonate_flag,0.293052175068121
+calcium_salt_flag,-0.11490010290649791
+citric_acid_flag,0.20936431868923566
+asparaginase_flag,2.4201317632627188e-08
+process_fried,2.4201317854671793e-08
+process_baked,-0.1198735455289019
+process_roasted,0.13712463896090893
+process_toasted,0.0
+process_extruded,-9.879169919714068e-09
+process_popped,1.2835746794969477e-08
+consumer_fries_baked,1.2835746739458325e-08
+consumer_fries_fried,2.4201317702016127e-08
+consumer_fries_process_known,2.4201317604871612e-08
+n_ingredients,0.046967753644787315
+ingredient_list_char_length,-0.19562668787722742
+has_ingredients_text,0.00975666289153786
+fat_100g,-0.01181093489863397
+sugars_100g,0.09771365988399734
+salt_100g,0.09654288942489665
+cat__Cereals,0.22049879352942475
+cat__Coffee (Brewed),-0.4936923645520547
+cat__Cookies and Granola Bars,0.0826367006426058
+cat__Crackers,0.1420430059562399
+cat__French Fries and Other Potato Foods (Consumer),0.2665081737408548
+cat__French Fries and Other Potato Foods (Restaurant and Take-Out),0.3531426793605182
+cat__Frozen Entrees and Snacks,-0.5877415944513964
+cat__Infant Foods,0.2731462821878973
+cat__Potato Chips,0.39889515343872706
+cat__Potato chips,0.2748369385055924
+cat__Pretzels,0.2026952308936308
+cat__Snack Foods (Miscellaneous),0.021615005814052256
+cat__Tortilla Chips,0.2630800796777273

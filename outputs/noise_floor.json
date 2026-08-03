@@ -1,0 +1,192 @@
+{
+  "dataset": "data/raw/fda_acrylamide_2011_2015.csv",
+  "n_rows_primary_analysis": 2107,
+  "n_products": 1011,
+  "excluded_category_prefixes": [
+    "breads and bakery",
+    "coffee (in ground",
+    "coffee (ground"
+  ],
+  "pooled_within_product_replicate_sd_log10": 0.23046407055251006,
+  "n_products_with_uncensored_replicates": 553,
+  "n_uncensored_replicate_observations": 1278,
+  "residual_sd_vs_category_median_log10": 0.4736453257677365,
+  "total_sd_log10": 0.5426310100136057,
+  "n_uncensored": 1455,
+  "implied_max_rmse_reduction_vs_category_median": 0.5134247969639549,
+  "implied_max_rmse_reduction_detail": {
+    "within_over_residual_sd": 0.486575203036045,
+    "implied_max_rmse_reduction": 0.5134247969639549,
+    "note": "Assumes category-median baseline RMSE \u2248 residual SD and that irreducible observation-level error is at least the pooled within-product replicate SD."
+  },
+  "per_category": [
+    {
+      "category_raw": "Beans",
+      "n_uncensored_rows": 9,
+      "n_products": 6,
+      "category_median_log10": 1.3010299956639813,
+      "residual_sd_log10": 0.5214426415492652,
+      "total_sd_log10": 0.5214426415492652
+    },
+    {
+      "category_raw": "Beverage (Other Than Coffee)",
+      "n_uncensored_rows": 9,
+      "n_products": 6,
+      "category_median_log10": 1.9030899869919435,
+      "residual_sd_log10": 0.3541767538953656,
+      "total_sd_log10": 0.3541767538953656
+    },
+    {
+      "category_raw": "Breakfast Foods (Other Than Cereal)",
+      "n_uncensored_rows": 51,
+      "n_products": 29,
+      "category_median_log10": 1.4771212547196624,
+      "residual_sd_log10": 0.4302749323778153,
+      "total_sd_log10": 0.4302749323778153
+    },
+    {
+      "category_raw": "Candy and Sweeteners",
+      "n_uncensored_rows": 24,
+      "n_products": 14,
+      "category_median_log10": 2.4225490200071285,
+      "residual_sd_log10": 0.6601751885260775,
+      "total_sd_log10": 0.6601751885260775
+    },
+    {
+      "category_raw": "Cereals",
+      "n_uncensored_rows": 184,
+      "n_products": 87,
+      "category_median_log10": 2.161202690533827,
+      "residual_sd_log10": 0.4824021009695743,
+      "total_sd_log10": 0.4824021009695743
+    },
+    {
+      "category_raw": "Cookies and Granola Bars",
+      "n_uncensored_rows": 221,
+      "n_products": 108,
+      "category_median_log10": 2.037426497940624,
+      "residual_sd_log10": 0.5274516652125846,
+      "total_sd_log10": 0.5274516652125846
+    },
+    {
+      "category_raw": "Cookies and granola bars",
+      "n_uncensored_rows": 2,
+      "n_products": 1,
+      "category_median_log10": 1.4771212547196624,
+      "residual_sd_log10": 0.0,
+      "total_sd_log10": 0.0
+    },
+    {
+      "category_raw": "Crackers",
+      "n_uncensored_rows": 97,
+      "n_products": 45,
+      "category_median_log10": 2.0644579892269186,
+      "residual_sd_log10": 0.4818090389630071,
+      "total_sd_log10": 0.48180903896300714
+    },
+    {
+      "category_raw": "Entrees and Snacks (Restaurant)",
+      "n_uncensored_rows": 4,
+      "n_products": 4,
+      "category_median_log10": 1.0,
+      "residual_sd_log10": 0.2385606273598312,
+      "total_sd_log10": 0.2385606273598312
+    },
+    {
+      "category_raw": "French Fries and Other Potato Foods (Consumer)",
+      "n_uncensored_rows": 201,
+      "n_products": 102,
+      "category_median_log10": 2.093421685162235,
+      "residual_sd_log10": 0.5000824501309283,
+      "total_sd_log10": 0.5000824501309282
+    },
+    {
+      "category_raw": "French Fries and Other Potato Foods (Restaurant and Take-Out)",
+      "n_uncensored_rows": 154,
+      "n_products": 81,
+      "category_median_log10": 2.5390688432590554,
+      "residual_sd_log10": 0.38723869705636577,
+      "total_sd_log10": 0.38723869705636577
+    },
+    {
+      "category_raw": "Frozen Entrees and Snacks",
+      "n_uncensored_rows": 39,
+      "n_products": 29,
+      "category_median_log10": 1.3617278360175928,
+      "residual_sd_log10": 0.3625947633036949,
+      "total_sd_log10": 0.3625947633036949
+    },
+    {
+      "category_raw": "Infant Foods",
+      "n_uncensored_rows": 59,
+      "n_products": 25,
+      "category_median_log10": 2.041392685158225,
+      "residual_sd_log10": 0.5985959030279943,
+      "total_sd_log10": 0.5985959030279943
+    },
+    {
+      "category_raw": "Nut Butter",
+      "n_uncensored_rows": 8,
+      "n_products": 5,
+      "category_median_log10": 1.7385606273598313,
+      "residual_sd_log10": 0.5749052595035732,
+      "total_sd_log10": 0.5749052595035732
+    },
+    {
+      "category_raw": "Nuts and Fruits",
+      "n_uncensored_rows": 50,
+      "n_products": 29,
+      "category_median_log10": 1.6989700043360187,
+      "residual_sd_log10": 0.5011504610017535,
+      "total_sd_log10": 0.5011504610017536
+    },
+    {
+      "category_raw": "Potato Chips",
+      "n_uncensored_rows": 146,
+      "n_products": 45,
+      "category_median_log10": 2.5333865185425126,
+      "residual_sd_log10": 0.36579786264364145,
+      "total_sd_log10": 0.36579786264364145
+    },
+    {
+      "category_raw": "Potato chips",
+      "n_uncensored_rows": 6,
+      "n_products": 3,
+      "category_median_log10": 2.905362846604871,
+      "residual_sd_log10": 0.46610154885565236,
+      "total_sd_log10": 0.4661015488556524
+    },
+    {
+      "category_raw": "Pretzels",
+      "n_uncensored_rows": 31,
+      "n_products": 21,
+      "category_median_log10": 2.0253058652647704,
+      "residual_sd_log10": 0.3646269599584918,
+      "total_sd_log10": 0.3646269599584918
+    },
+    {
+      "category_raw": "Snack Foods (Miscellaneous)",
+      "n_uncensored_rows": 88,
+      "n_products": 53,
+      "category_median_log10": 2.113943352306837,
+      "residual_sd_log10": 0.5313904966060308,
+      "total_sd_log10": 0.5313904966060309
+    },
+    {
+      "category_raw": "Soup",
+      "n_uncensored_rows": 12,
+      "n_products": 7,
+      "category_median_log10": 1.7781512503836436,
+      "residual_sd_log10": 0.46899425765256675,
+      "total_sd_log10": 0.46899425765256675
+    },
+    {
+      "category_raw": "Tortilla Chips",
+      "n_uncensored_rows": 60,
+      "n_products": 32,
+      "category_median_log10": 2.2296962438796157,
+      "residual_sd_log10": 0.40398424948115136,
+      "total_sd_log10": 0.4039842494811514
+    }
+  ]
+}

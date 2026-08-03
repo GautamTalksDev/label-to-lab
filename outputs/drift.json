@@ -1,0 +1,153 @@
+{
+  "analysis": "temporal_category_drift",
+  "sample": "matched_modelling_features",
+  "n_train_2011": 537,
+  "n_test_2015": 520,
+  "n_shared_categories": 12,
+  "categories_only_2011": [
+    "Coffee (Brewed)",
+    "Potato chips"
+  ],
+  "categories_only_2015": [
+    "Beans",
+    "Beverage (Other Than Coffee)",
+    "Candy and Sweeteners",
+    "Entrees and Snacks (Restaurant)",
+    "Nut Butter",
+    "Nuts and Fruits",
+    "Soup"
+  ],
+  "n_bootstrap": 2000,
+  "seed": 20260802,
+  "shift_definition": "median_log10_2015_minus_median_log10_2011",
+  "category_shifts": [
+    {
+      "category_raw": "Breakfast Foods (Other Than Cereal)",
+      "n_2011": 35,
+      "n_2015": 18,
+      "median_log10_2011": 1.3617278360175928,
+      "median_log10_2015": 1.0,
+      "shift_log10": -0.36172783601759284,
+      "shift_ci95_lo": -0.4623979978989561,
+      "shift_ci95_hi": -0.2041199826559248
+    },
+    {
+      "category_raw": "Cereals",
+      "n_2011": 126,
+      "n_2015": 26,
+      "median_log10_2011": 2.0791661658544904,
+      "median_log10_2015": 1.6020599913279625,
+      "shift_log10": -0.4771061745265279,
+      "shift_ci95_lo": -1.1038037209559568,
+      "shift_ci95_hi": -0.005832203027933636
+    },
+    {
+      "category_raw": "Cookies and Granola Bars",
+      "n_2011": 103,
+      "n_2015": 46,
+      "median_log10_2011": 1.8692317197309762,
+      "median_log10_2015": 1.7720340221751378,
+      "shift_log10": -0.0971976975558384,
+      "shift_ci95_lo": -0.5976961090744228,
+      "shift_ci95_hi": 0.45176691190202023
+    },
+    {
+      "category_raw": "Crackers",
+      "n_2011": 43,
+      "n_2015": 28,
+      "median_log10_2011": 2.1903316981702914,
+      "median_log10_2015": 1.6020599913279625,
+      "shift_log10": -0.5882717068423289,
+      "shift_ci95_lo": -1.2576785748691846,
+      "shift_ci95_hi": -0.18688156357193586
+    },
+    {
+      "category_raw": "French Fries and Other Potato Foods (Consumer)",
+      "n_2011": 46,
+      "n_2015": 28,
+      "median_log10_2011": 2.1182182427081653,
+      "median_log10_2015": 1.7512135599922165,
+      "shift_log10": -0.36700468271594877,
+      "shift_ci95_lo": -0.9677032448761747,
+      "shift_ci95_hi": -0.18595380566810737
+    },
+    {
+      "category_raw": "French Fries and Other Potato Foods (Restaurant and Take-Out)",
+      "n_2011": 12,
+      "n_2015": 14,
+      "median_log10_2011": 2.487839952953207,
+      "median_log10_2015": 2.792391689498254,
+      "shift_log10": 0.30455173654504675,
+      "shift_ci95_lo": 0.15124583828212754,
+      "shift_ci95_hi": 0.4685549821599703
+    },
+    {
+      "category_raw": "Frozen Entrees and Snacks",
+      "n_2011": 37,
+      "n_2015": 54,
+      "median_log10_2011": 1.0,
+      "median_log10_2015": 1.0,
+      "shift_log10": 0.0,
+      "shift_ci95_lo": 0.0,
+      "shift_ci95_hi": 0.0
+    },
+    {
+      "category_raw": "Infant Foods",
+      "n_2011": 21,
+      "n_2015": 22,
+      "median_log10_2011": 2.5550944485783194,
+      "median_log10_2015": 1.0,
+      "shift_log10": -1.5550944485783194,
+      "shift_ci95_lo": -1.7315887651867388,
+      "shift_ci95_hi": -0.9912260756924949
+    },
+    {
+      "category_raw": "Potato Chips",
+      "n_2011": 59,
+      "n_2015": 30,
+      "median_log10_2011": 2.385606273598312,
+      "median_log10_2015": 2.568043048692049,
+      "shift_log10": 0.1824367750937368,
+      "shift_ci95_lo": -0.03365977995031759,
+      "shift_ci95_hi": 0.3672920911379748
+    },
+    {
+      "category_raw": "Pretzels",
+      "n_2011": 10,
+      "n_2015": 7,
+      "median_log10_2011": 2.4199274923009426,
+      "median_log10_2015": 1.9542425094393248,
+      "shift_log10": -0.46568498286161786,
+      "shift_ci95_lo": -0.6766936096248666,
+      "shift_ci95_hi": -0.15773136794757867
+    },
+    {
+      "category_raw": "Snack Foods (Miscellaneous)",
+      "n_2011": 8,
+      "n_2015": 55,
+      "median_log10_2011": 1.7423634021493308,
+      "median_log10_2015": 1.6020599913279625,
+      "shift_log10": -0.14030341082136832,
+      "shift_ci95_lo": -0.8744336538197532,
+      "shift_ci95_hi": 0.2330810315665377
+    },
+    {
+      "category_raw": "Tortilla Chips",
+      "n_2011": 15,
+      "n_2015": 17,
+      "median_log10_2011": 2.012837224705172,
+      "median_log10_2015": 2.1760912590556813,
+      "shift_log10": 0.16325403435050934,
+      "shift_ci95_lo": -0.36172783601759306,
+      "shift_ci95_hi": 0.5451551399914898
+    }
+  ],
+  "drift_cost": {
+    "n_test": 520,
+    "rmse_2011_category_median_on_2015": 0.7511409575075705,
+    "rmse_2015_oracle_category_median_on_2015": 0.562888667328614,
+    "drift_cost_rmse": 0.1882522901789565,
+    "drift_cost_rmse_ratio_vs_oracle": 1.3344396522892776
+  },
+  "note": "No model refitting. Drift cost isolates how much worse a locked 2011 category-median baseline is than an infeasible 2015 oracle median on the same 2015 matched holdout."
+}

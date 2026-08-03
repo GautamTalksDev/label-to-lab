@@ -1,0 +1,15 @@
+{
+  "n_unique_products": 991,
+  "n_candidate_rows": 4107,
+  "n_with_gated_match": 472,
+  "distinct_off_codes_top1": 439,
+  "top1_score_mean": 44.952044683143065,
+  "top1_score_median": 0.0,
+  "match_rate_top1_ge_70": 0.47628657921291623,
+  "match_rate_top1_ge_80": 0.44702320887991925,
+  "match_rate_top1_ge_90": 0.3834510595358224,
+  "match_rate_top1_ge_95": 0.3491422805247225,
+  "scorer": "WRatio + token_sort>=75 + length_ratio>=0.6 + brand stage",
+  "fda_source": "data/raw/fda_acrylamide_2011_2015.csv",
+  "primary_analysis_only": true
+}
